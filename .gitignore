@@ -1,0 +1,18 @@
+# 构建产物
+build/
+*.apk
+*.idsig
+
+# 签名密钥，绝对不能提交
+*.jks
+*.keystore
+
+# 运行时状态
+state/
+*.log
+
+# 编辑器
+.idea/
+*.iml
+.vscode/
+.DS_Store
